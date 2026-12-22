@@ -2,4 +2,4 @@
 
 確認用の書き出しです。直接なおさず、もとの usapon-machi の shogatsu-2027/integration から作り直します（tools/build-test-site.mjs）。
 
-もと: 753e2d4
+もと: 8e2f2b7
